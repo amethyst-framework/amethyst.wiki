@@ -1,4 +1,4 @@
-# [Amethyst web framework](https://github.com/Codcore/Amethyst/blob/master/README.md) wiki
+# [Amethyst](https://github.com/Codcore/Amethyst/blob/master/README.md) wiki
 Here you can find detail information about Amethyst:
 
 * [Installation](https://github.com/Codcore/Amethyst/wiki/Installation)
