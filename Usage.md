@@ -11,8 +11,8 @@ From that moment, you can type ```App.new``` instead of ```Base::App.new```, ```
 
 Here are list of Amethyst submodules:
 
-* Amethyst::Base
-* Amethyst::Dispatch
-* Amethyst::Http
-* Amethyst::Middleware
-* Amethyst::Support
+* ```Amethyst::Base```
+* ```Amethyst::Dispatch```
+* ```Amethyst::Http```
+* ```Amethyst::Middleware```
+* ```Amethyst::Support```
