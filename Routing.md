@@ -9,6 +9,8 @@ app.routes.draw do |routes|
   all "/bye", "index#bye"
   # maps POST "/form/ to "form" action of IndexController
   post "/form/", "index#form" 
+  
+  register IndexController # registering controller in router
 end
 ```
 Note, ```/bye``` and ```/bye/``` work slightly different. First matches ```/bye, /bye/, /bye_something```, second is "strict",
@@ -20,9 +22,18 @@ You can specify params to be captured:
 get "/users/:id", "users#show"
 ```
 This parameter will be available at ```UsersController``` show action:
-```
+```crystal
 def show
    request.path_params["id"]
+end
+```
+### Controllers registering
+After creating controllers you need to register them:
+```crystal
+app.routes.draw do |routes|
+  #routes describing here
+  register StoreController
+  register OtherController
 end
 ```
 ### Currently, following route "drawers" available:
