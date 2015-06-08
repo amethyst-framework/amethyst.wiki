@@ -1,4 +1,4 @@
-# Middleware
+## Middleware
 Middleware are implemented as classes. Middleware class inherits from ```Base::Middleware``` (or, just type ```Middleware``` if you prefer ```require amethyst/all```), and should have the ```call``` method, and return an ```Amethyst::Http::Response```. (usually, by calling next midleware in ```MiddlewareStack``` with ```@app.call(request)```)
 
 ```crystal
