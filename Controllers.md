@@ -18,6 +18,8 @@ class IndexController < Base::Controller
   end
 end
 ```
+Controllers must be later [registered in application](https://github.com/Codcore/Amethyst/wiki/Applications).
+
 ## Actions
 Controllers describe actions as a methods. You should specify your actions methods next way: 
 
@@ -35,6 +37,7 @@ def hello
           <img src='/images/amethyst.jpg'>"
   end
 ```
+You use your actions to describe a [routes](https://github.com/Codcore/Amethyst/wiki/Routing) for your application.
 
 ### Parameters
 Amethyst doing all work about handling requests and responses and their parameters for you automatically.
