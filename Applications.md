@@ -6,7 +6,13 @@ class TestApp < Base::App
   # Rails-like approach to describe routes.It consists of path
   # and string "controller_name#action_name"
   # You can specify params to be captured:
-  # get "/users/:id", "users#show" (not works yet)
+  # get "/users/:id", "users#show"
+  
+  # sets HttpLogger and TimeLogger middleware
+  settings.configure do |conf|
+    conf.environment = "production"
+  end
+  
   routes.draw do
     all "/all/:id", "index#hello" # "id" will be available at request.ath_parameters"
     get "/",    "index#hello"
@@ -26,3 +32,7 @@ end
 app = TestApp.new
 app.serve
 ```
+## Environments
+For now, Amethyst has two environments, that sets different middleware sets:
+* ```production``` - all base middleware
+* ```development``` - all base middleware plus devtools, such as logging
