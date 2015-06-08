@@ -2,7 +2,7 @@
 
 Amethyst has Rails-like approach to describe routes:
 ```crystal 
-app.routes.draw do |routes|
+Base::App.routes.draw do |routes|
   # maps GET "/" to "hello" action of IndexController
   get "/",    "index#hello"
   # maps GET, POST, PUT, DELETE "/bye" to "bye" action of IndexController
@@ -15,6 +15,7 @@ end
 ```
 Note, ```/bye``` and ```/bye/``` work slightly different. First matches ```/bye, /bye/, /bye_something```, second is "strict",
 and matches only ```/bye``` and ```/bye/```. Both not matches ```/bye/something```.
+[See how describe routes in application class](https://github.com/Codcore/Amethyst/wiki/Applications). 
 
 ### Path params
 You can specify params to be captured:
