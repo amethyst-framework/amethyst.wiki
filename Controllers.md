@@ -1,5 +1,5 @@
 # Controllers
-Amethyst controllers are classes with method-based actions. The name of any controller must be like ```NameController```, and it needs to be inherited from ```Base::Controller```. Here is an example of simple  Amethyst controller:
+Amethyst controllers are classes with method-based actions. The name of any controller must be like ```NameController```, and it must be inherited from ```Base::Controller```. Here is an example of simple  Amethyst controller:
 
 ```crystal
 require "../src/amethyst"
