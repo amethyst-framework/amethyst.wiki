@@ -2,7 +2,7 @@
 Here you can find detail information about Amethyst:
 
 * [Installation](https://github.com/Codcore/Amethyst/wiki/Installation)
-* [Usage]()
+* [Usage](https://github.com/Codcore/Amethyst/wiki/Usage)
 * [Controllers](https://github.com/Codcore/Amethyst/wiki/Controllers)
 * [Routing](https://github.com/Codcore/Amethyst/wiki/Routing)
 * [Middleware](https://github.com/Codcore/Amethyst/wiki/Middleware)
