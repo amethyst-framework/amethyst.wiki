@@ -8,9 +8,9 @@ class TestApp < Base::App
   # You can specify params to be captured:
   # get "/users/:id", "users#show"
   
-  # sets HttpLogger and TimeLogger middleware
+  # sets developing mode middleware
   settings.configure do |conf|
-    conf.environment = "production"
+    conf.environment = "development"
   end
   
   routes.draw do
