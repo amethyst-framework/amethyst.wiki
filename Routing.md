@@ -31,7 +31,7 @@ end
 ### Controllers registering
 After creating controllers you need to register them:
 ```crystal
-app.routes.draw do |routes|
+Base::App.routes.draw do |routes|
   #routes describing here
   register StoreController
   register OtherController
