@@ -25,7 +25,7 @@ def show
    request.path_params["id"]
 end
 ```
-## Currently, following route "drawers" available:
+### Currently, following route "drawers" available:
 * ```get(pattern : String, controller_action : String)```
 * ```post(pattern : String, controller_action : String)```
 * ```put(pattern : String, controller_action : String)```
