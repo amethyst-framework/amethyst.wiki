@@ -7,4 +7,12 @@ If you want to load Amethyst into a global namespace to be able not to prepend c
 ```crystal
 require "amethyst/all"
 ```
-From that moment, you can type ```App.new``` instead of ```Base::App.new```, ```Base::Controller``` instead ```Base::Controller```, etc.)
+From that moment, you can type ```App.new``` instead of ```Base::App.new```, ```Controller``` instead ```Base::Controller```, etc.)
+
+Here are list of Amethyst submodules:
+
+* Amethyst::Base
+* Amethyst::Dispatch
+* Amethyst::Http
+* Amethyst::Middleware
+* Amethyst::Support
