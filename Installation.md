@@ -9,6 +9,7 @@ Or add it to `Projectfile` of your Crystal project
 ```crystal
 deps do
   github "Codcore/amethyst"
+  github "spalger/crystal-mime"
 end
 ```
 You can play with examples of simple web-application written with Amethyst at [examples](https://github.com/Codcore/Amethyst/tree/master/examples) directory:
