@@ -13,5 +13,6 @@ end
 ```
 You can play with examples of simple web-application written with Amethyst at [examples](https://github.com/Codcore/Amethyst/tree/master/examples) directory:
 ```
+crystal deps
 crystal examples/simple_application.cr
 ```
