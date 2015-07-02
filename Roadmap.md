@@ -4,4 +4,10 @@
 - [ ] View helpers
 - [ ] Resourceful routing
 - [ ] Base scaffolding
-- [ ] ActiveSupport (gzip, inflate\deflate)
+- [ ] ActiveSupport
+  -  [ ] Gzip
+  -  [ ] Inflate\Deflate
+  -  [ ] Json_encoder
+- [ ] Session
+  -  [x] Pool
+  -  [ ] Cookie
