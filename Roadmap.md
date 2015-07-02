@@ -4,3 +4,4 @@
 - [ ] View helpers
 - [ ] Resourceful routing
 - [ ] Base scaffolding
+- [ ] ActiveSupport (gzip, inflate\deflate)
