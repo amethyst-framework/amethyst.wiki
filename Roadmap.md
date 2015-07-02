@@ -2,6 +2,9 @@
 - [ ] Rails-like filters for actions
 - [ ] Route helpers
 - [ ] View helpers
+  - [ ] Buttons
+  - [ ] Forms
+  - [ ] Tags
 - [ ] Resourceful routing
 - [ ] Base scaffolding
 - [ ] ActiveSupport
