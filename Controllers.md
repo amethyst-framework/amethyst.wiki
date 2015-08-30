@@ -35,7 +35,7 @@ def hello
     html "<p>Hello, you're asked a #{request.method} #{request.path}</p> \n
           <a href='/bye'>Visit <b>bye</b> action</a>
           <img src='/images/amethyst.jpg'>"
-  end
+end
 ```
 You use your actions to describe a [routes](https://github.com/Codcore/Amethyst/wiki/Routing) for your application.
 
