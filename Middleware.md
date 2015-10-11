@@ -6,7 +6,7 @@ def call(request)
   # do something
   response = @app.call(request) # here response came from 'upper' middleware
   # do something
-  response # return response down in stack
+  response # return response down to the stack
 end
 ```
  Here is an example of middleware that calculates time elapsed between request and response.
