@@ -1,5 +1,5 @@
 # [Amethyst](https://github.com/Codcore/Amethyst/blob/master/README.md) wiki
-Here you can find detail information about Amethyst:
+Here you can find detailed information about Amethyst:
 
 * [Installation](https://github.com/Codcore/Amethyst/wiki/Installation)
 * [Usage](https://github.com/Codcore/Amethyst/wiki/Usage)
