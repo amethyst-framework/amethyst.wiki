@@ -24,7 +24,7 @@ authors:
   - Your Name <yourname@example.com>
 
 dependencies:
-  amethyst:
+  crystal-on-rails:
     git: "https://github.com/codcore/amethyst.git"
     branch: "master"
 
