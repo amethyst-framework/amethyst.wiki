@@ -14,7 +14,7 @@ class IndexController < Base::Controller
   end
 
   def bye   #bye action
-    text "Bye!We hope you will come back"
+    text "Bye! We hope you will come back"
   end
 end
 ```
